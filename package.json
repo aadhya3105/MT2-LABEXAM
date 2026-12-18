@@ -1,0 +1,16 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Neighbourhood Grocery Store Application - MT2 Lab Examination",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
